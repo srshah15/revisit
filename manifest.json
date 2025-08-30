@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "TikTok Video Summarizer",
+    "version": "1.0",
+    "description": "Extract TikTok video links and generate AI-powered summaries using audio transcription and GPT-4 analysis.",
+    "permissions": ["activeTab", "scripting"],
+    "action": {
+      "default_popup": "popup.html"
+    },
+    "content_scripts": [
+      {
+        "matches": ["*://www.tiktok.com/*"],
+        "js": ["content.js"]
+      }
+    ]
+  }
+  
